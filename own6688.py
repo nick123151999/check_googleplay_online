@@ -46,7 +46,7 @@ APP_LIST = [
     "https://play.google.com/store/apps/details?id=com.lssus.luckyslots",
     "https://play.google.com/store/apps/details?id=com.fortunerush.raviksolmaveth",
     "https://play.google.com/store/apps/details?id=com.cutso.cuterebbit",
-    https://play.google.com/store/apps/details?id=com.brickbreaker.jjjsk
+    https://play.google.com/store/apps/details?id=com.brickbreaker.jjjsk,
 
 ]
 
