@@ -35,6 +35,9 @@ APP_LIST = [
      "https://play.google.com/store/apps/details?id=com.brickbreaker.jjjsk",
     "https://play.google.com/store/apps/details?id=com.masterslots.gemcascade",
     "https://play.google.com/store/apps/details?id=com.masterteenpatti.threecardarena",
+    "https://play.google.com/store/apps/details?id=com.masterjhandimunda.dicepatterns",
+    "https://play.google.com/store/apps/details?id=com.masterbox.treasurevault",
+    
     
 
 ]
